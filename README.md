@@ -51,7 +51,7 @@ records the article and prompt in `metadata.generation`), asks a model for a bet
 from the edited ones, and tests both prompts on the newest 40 stories with the production
 model. A model compares each pair blindly with the broadcast text and checks both against
 the article. The new prompt wins only when it is better often enough to rule out luck
-(sign test, p < 0.05), with no more unsupported statements or texts over 70 words. Then
+(sign test, p < 0.05), with no more unsupported statements or texts over 80 words. Then
 the workflow opens a pull request; otherwise it saves the report in `reports/`. A run
 makes at most 121 calls (the cap is 130) and skips very long stories and proposals, which
 bounds what it sends. The prompt diff in the pull request is the check that a new prompt

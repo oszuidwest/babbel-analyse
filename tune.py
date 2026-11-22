@@ -22,7 +22,7 @@ import label
 PROMPT = Path("speech-prompt.txt")
 PROD_MODEL = os.environ.get("PROD_MODEL", "gpt-5.6-sol")  # keep equal to the plugin setting
 DAYS, TEST, LEARN, MIN_LEARN = 35, 40, 60, 30
-WORD_LIMIT = 70  # soft: the editors publish over 65 words in about 40% of the stories
+WORD_LIMIT = 80  # soft: the prompt allows up to 75 words
 # Longer stories and proposed prompts are skipped, not cut, so the test sees the real
 # input; with at most 121 calls these limits bound what a run sends.
 ARTICLE_MAX, TEXT_MAX, PROMPT_MAX = 8000, 1500, 4000
@@ -45,7 +45,7 @@ PROPOSE = (
     "Keep these rules: every statement is supported by the article and nothing is added; "
     "names and places stay as they are; dates, times and numbers keep their value, but rounding "
     "them so they sound natural on the radio is allowed, as the editors do ('16.55 uur' becomes "
-    "'vijf uur'); one paragraph of at most 65 words; spoken Dutch at B1 level; keep or add the "
+    "'vijf uur'); one paragraph of at most 75 words; spoken Dutch at B1 level; keep or add the "
     "{year} placeholder for the current year. Keep the concrete word and number examples of the "
     "current prompt unless the edits show they are wrong."
 )
@@ -165,7 +165,7 @@ def check(prompt, cs):
     lines += [
         "",
         f"{'New prompt proposed' if ok else 'No change'}: it needs to win the blind comparison "
-        "(p < 0.05) without more unsupported statements or texts over 70 words.",
+        f"(p < 0.05) without more unsupported statements or texts over {WORD_LIMIT} words.",
         "",
         "| | Current | New |",
         "| --- | ---: | ---: |",
