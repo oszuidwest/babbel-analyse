@@ -43,13 +43,17 @@ PROPOSE = (
     "added later, timing and one-off taste. Change the prompt as little as needed, in Dutch, "
     "without examples from specific articles, and leave it unchanged when nothing recurs. "
     "Keep these rules: every statement is supported by the article and nothing is added; "
-    "names, places, dates, times and numbers stay as they are; one paragraph of at most 65 "
-    "words; spoken Dutch at B1 level; keep or add the {year} placeholder for the current year."
+    "names and places stay as they are; dates, times and numbers keep their value, but rounding "
+    "them so they sound natural on the radio is allowed, as the editors do ('16.55 uur' becomes "
+    "'vijf uur'); one paragraph of at most 65 words; spoken Dutch at B1 level; keep or add the "
+    "{year} placeholder for the current year. Keep the concrete word and number examples of the "
+    "current prompt unless the edits show they are wrong."
 )
 JUDGE = (
     "You compare two Dutch radio news texts, A and B, written from the same article. Check "
     "each against the article: does it state anything the article does not support, such as "
-    "changed names, places, dates or numbers, or a plan told as a fact? Then decide which one "
+    "changed names, places, dates or numbers, or a plan told as a fact? Rounding a time or "
+    "number so it sounds natural on the radio is fine. Then decide which one "
     "an editor would need to change less to get a text they would broadcast like the "
     "reference. Do not reward sharing exact words with the reference."
 )
