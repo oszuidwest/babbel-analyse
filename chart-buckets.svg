@@ -92,10 +92,10 @@
 <rect x="656.8" y="60.0" width="36.6" height="65.0" fill="#dc2626"/>
 <text x="675.1" y="316" text-anchor="middle" fill="#374151">W46</text>
 <text x="675.1" y="332" text-anchor="middle" fill="#9ca3af" font-size="10">n=48</text>
-<rect x="699.4" y="197.1" width="36.6" height="102.9" fill="#16a34a"/>
-<rect x="699.4" y="66.9" width="36.6" height="130.3" fill="#f59e0b"/>
-<rect x="699.4" y="60.0" width="36.6" height="6.9" fill="#dc2626"/>
+<rect x="699.4" y="182.8" width="36.6" height="117.2" fill="#16a34a"/>
+<rect x="699.4" y="65.6" width="36.6" height="117.2" fill="#f59e0b"/>
+<rect x="699.4" y="60.0" width="36.6" height="5.6" fill="#dc2626"/>
 <text x="717.7" y="316" text-anchor="middle" fill="#374151">W47</text>
-<text x="717.7" y="332" text-anchor="middle" fill="#9ca3af" font-size="10">n=35</text>
+<text x="717.7" y="332" text-anchor="middle" fill="#9ca3af" font-size="10">n=43</text>
 <line x1="60" y1="300" x2="736" y2="300" stroke="#9ca3af"/>
 </svg>

@@ -8,19 +8,19 @@ A GitHub Action runs every Monday night at 03:00 NL time, refreshes the data and
 <!-- BEGIN:STATS -->
 ## Latest results
 
-**Last week (2026-W47, n=35):**
+**Last week (2026-W47, n=43):**
 
-- 43% accurate
-- 54% edited
-- 3% rewritten
+- 49% accurate
+- 49% edited
+- 2% rewritten
 
-![Share of accurate / edited / rewritten per week](chart-buckets.svg?v=b7f0b9a2)
+![Share of accurate / edited / rewritten per week](chart-buckets.svg?v=776ddfb0)
 
-![Mean word count AI vs. published per week](chart-words.svg?v=c7197824)
+![Mean word count AI vs. published per week](chart-words.svg?v=a63af603)
 
 | Week | n | % accurate | % edited | % rewritten | Words AI | Words pub. | % AI > 65 | % pub. > 65 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-W47 | 35 | 43% | 54% | 3% | 63 | 67 | 0% | 43% |
+| 2026-W47 | 43 | 49% | 49% | 2% | 63 | 66 | 2% | 40% |
 | 2026-W46 | 48 | 27% | 46% | 27% | 64 | 68 | 6% | 62% |
 | 2026-W45 | 55 | 42% | 47% | 11% | 64 | 66 | 2% | 40% |
 | 2026-W44 | 58 | 48% | 43% | 9% | 63 | 65 | 7% | 43% |

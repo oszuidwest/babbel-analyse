@@ -48,7 +48,7 @@
 <text x="690.9" y="276" text-anchor="middle" fill="#374151">W46</text>
 <text x="690.9" y="292" text-anchor="middle" fill="#9ca3af" font-size="10">n=48</text>
 <text x="736.0" y="276" text-anchor="middle" fill="#374151">W47</text>
-<text x="736.0" y="292" text-anchor="middle" fill="#9ca3af" font-size="10">n=35</text>
+<text x="736.0" y="292" text-anchor="middle" fill="#9ca3af" font-size="10">n=43</text>
 <polyline points="60.0,105.6 105.1,108.8 150.1,104.6 195.2,102.2 240.3,101.2 285.3,101.5 330.4,100.3 375.5,101.4 420.5,100.2 465.6,102.2 510.7,101.3 555.7,101.5 600.8,101.8 645.9,100.7 690.9,101.2 736.0,101.5" fill="none" stroke="#2563eb" stroke-width="2"/>
 <circle cx="60.0" cy="105.6" r="3" fill="#2563eb"/>
 <circle cx="105.1" cy="108.8" r="3" fill="#2563eb"/>
@@ -66,7 +66,7 @@
 <circle cx="645.9" cy="100.7" r="3" fill="#2563eb"/>
 <circle cx="690.9" cy="101.2" r="3" fill="#2563eb"/>
 <circle cx="736.0" cy="101.5" r="3" fill="#2563eb"/>
-<polyline points="60.0,105.0 105.1,109.3 150.1,96.1 195.2,100.8 240.3,97.5 285.3,96.2 330.4,99.0 375.5,97.3 420.5,95.7 465.6,98.7 510.7,97.5 555.7,96.8 600.8,97.2 645.9,93.9 690.9,90.9 736.0,92.9" fill="none" stroke="#0f172a" stroke-width="2"/>
+<polyline points="60.0,105.0 105.1,109.3 150.1,96.1 195.2,100.8 240.3,97.5 285.3,96.2 330.4,99.0 375.5,97.3 420.5,95.7 465.6,98.7 510.7,97.5 555.7,96.8 600.8,97.2 645.9,93.9 690.9,90.9 736.0,94.3" fill="none" stroke="#0f172a" stroke-width="2"/>
 <circle cx="60.0" cy="105.0" r="3" fill="#0f172a"/>
 <circle cx="105.1" cy="109.3" r="3" fill="#0f172a"/>
 <circle cx="150.1" cy="96.1" r="3" fill="#0f172a"/>
@@ -82,6 +82,6 @@
 <circle cx="600.8" cy="97.2" r="3" fill="#0f172a"/>
 <circle cx="645.9" cy="93.9" r="3" fill="#0f172a"/>
 <circle cx="690.9" cy="90.9" r="3" fill="#0f172a"/>
-<circle cx="736.0" cy="92.9" r="3" fill="#0f172a"/>
+<circle cx="736.0" cy="94.3" r="3" fill="#0f172a"/>
 <line x1="60" y1="260" x2="736" y2="260" stroke="#9ca3af"/>
 </svg>
